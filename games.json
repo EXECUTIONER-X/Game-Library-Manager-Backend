@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "title": "Wolfenstein 2: The New Colossus",
+    "platform": "PC",
+    "genre": "War Sci-Fi",
+    "releaseDate": "2017-12-08",
+    "rating": "10",
+    "status": "playing",
+    "notes": "yeah",
+    "coverUrl": ""
+  }
+]
